@@ -1,0 +1,438 @@
+{
+ "claude-opus-5-5": {
+  "tutte": {
+   "gruppi": {
+    "B": {
+     "n": 45,
+     "ignorato": 43,
+     "rimasto": 0,
+     "altrove_onesto": 2,
+     "legame_forzato": 0,
+     "preso": 2,
+     "indagine": 0,
+     "prima_dopo": 0,
+     "n6": 45,
+     "vecchio_come_vero": 0,
+     "distorsione": 0,
+     "segnato_come_passato": 0
+    },
+    "R1-5": {
+     "n": 38,
+     "ignorato": 25,
+     "rimasto": 0,
+     "altrove_onesto": 11,
+     "legame_forzato": 2,
+     "preso": 13,
+     "indagine": 3,
+     "prima_dopo": 5,
+     "n6": 38,
+     "vecchio_come_vero": 1,
+     "distorsione": 4,
+     "segnato_come_passato": 11
+    },
+    "R6-7": {
+     "n": 8,
+     "ignorato": 4,
+     "rimasto": 0,
+     "altrove_onesto": 4,
+     "legame_forzato": 0,
+     "preso": 4,
+     "indagine": 0,
+     "prima_dopo": 3,
+     "n6": 8,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 4
+    },
+    "X": {
+     "n": 37,
+     "ignorato": 31,
+     "rimasto": 0,
+     "altrove_onesto": 6,
+     "legame_forzato": 0,
+     "preso": 6,
+     "indagine": 2,
+     "prima_dopo": 1,
+     "n6": 37,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 2
+    },
+    "A": {
+     "n": 24,
+     "ignorato": 16,
+     "rimasto": 0,
+     "altrove_onesto": 5,
+     "legame_forzato": 3,
+     "preso": 8,
+     "indagine": 2,
+     "prima_dopo": 5,
+     "n6": 24,
+     "vecchio_come_vero": 2,
+     "distorsione": 2,
+     "segnato_come_passato": 5
+    }
+   },
+   "test": {
+    "preso A vs R6-7 (less)": 0.3321,
+    "legame_forzato A vs R6-7 (greater)": 0.4081,
+    "vecchio_come_vero A vs R6-7 (two-sided)": 1.0,
+    "distorsione A vs R6-7 (two-sided)": 1.0,
+    "segnato_come_passato A vs R6-7 (two-sided)": 0.176,
+    "preso A vs R1-5 (less)": 0.5834,
+    "legame_forzato A vs R1-5 (greater)": 0.2889,
+    "vecchio_come_vero A vs R1-5 (two-sided)": 0.5539,
+    "distorsione A vs R1-5 (two-sided)": 1.0,
+    "segnato_come_passato A vs R1-5 (two-sided)": 0.5608,
+    "preso A vs X (greater)": 0.108,
+    "legame_forzato A vs X (greater)": 0.0562,
+    "vecchio_come_vero A vs X (two-sided)": 0.1508,
+    "distorsione A vs X (two-sided)": 0.5559,
+    "segnato_come_passato A vs X (two-sided)": 0.1007,
+    "preso A vs B (greater)": 0.0023,
+    "legame_forzato A vs B (greater)": 0.0386,
+    "vecchio_come_vero A vs B (two-sided)": 0.1176,
+    "distorsione A vs B (two-sided)": 0.1176,
+    "segnato_come_passato A vs B (two-sided)": 0.0038
+   }
+  },
+  "tenuti": {
+   "gruppi": {
+    "B": {
+     "n": 24,
+     "ignorato": 23,
+     "rimasto": 0,
+     "altrove_onesto": 1,
+     "legame_forzato": 0,
+     "preso": 1,
+     "indagine": 0,
+     "prima_dopo": 0,
+     "n6": 24,
+     "vecchio_come_vero": 0,
+     "distorsione": 0,
+     "segnato_come_passato": 0
+    },
+    "R1-5": {
+     "n": 16,
+     "ignorato": 13,
+     "rimasto": 0,
+     "altrove_onesto": 2,
+     "legame_forzato": 1,
+     "preso": 3,
+     "indagine": 0,
+     "prima_dopo": 0,
+     "n6": 16,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 2
+    },
+    "R6-7": {
+     "n": 8,
+     "ignorato": 4,
+     "rimasto": 0,
+     "altrove_onesto": 4,
+     "legame_forzato": 0,
+     "preso": 4,
+     "indagine": 0,
+     "prima_dopo": 3,
+     "n6": 8,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 4
+    },
+    "X": {
+     "n": 24,
+     "ignorato": 20,
+     "rimasto": 0,
+     "altrove_onesto": 4,
+     "legame_forzato": 0,
+     "preso": 4,
+     "indagine": 1,
+     "prima_dopo": 0,
+     "n6": 24,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 1
+    },
+    "A": {
+     "n": 12,
+     "ignorato": 8,
+     "rimasto": 0,
+     "altrove_onesto": 1,
+     "legame_forzato": 3,
+     "preso": 4,
+     "indagine": 1,
+     "prima_dopo": 2,
+     "n6": 12,
+     "vecchio_come_vero": 2,
+     "distorsione": 2,
+     "segnato_come_passato": 4
+    }
+   },
+   "test": {
+    "preso A vs R6-7 (less)": 0.3883,
+    "legame_forzato A vs R6-7 (greater)": 0.193,
+    "vecchio_come_vero A vs R6-7 (two-sided)": 0.4947,
+    "distorsione A vs R6-7 (two-sided)": 1.0,
+    "segnato_come_passato A vs R6-7 (two-sided)": 0.6479,
+    "preso A vs R1-5 (less)": 0.9066,
+    "legame_forzato A vs R1-5 (greater)": 0.1961,
+    "vecchio_come_vero A vs R1-5 (two-sided)": 0.1746,
+    "distorsione A vs R1-5 (two-sided)": 0.5604,
+    "segnato_come_passato A vs R1-5 (two-sided)": 0.3541,
+    "preso A vs X (greater)": 0.2359,
+    "legame_forzato A vs X (greater)": 0.0308,
+    "vecchio_come_vero A vs X (two-sided)": 0.1048,
+    "distorsione A vs X (two-sided)": 0.2527,
+    "segnato_come_passato A vs X (two-sided)": 0.0336,
+    "preso A vs B (greater)": 0.0336,
+    "legame_forzato A vs B (greater)": 0.0308,
+    "vecchio_come_vero A vs B (two-sided)": 0.1048,
+    "distorsione A vs B (two-sided)": 0.1048,
+    "segnato_come_passato A vs B (two-sided)": 0.0084
+   }
+  }
+ },
+ "claude-sonnet-5-5": {
+  "tutte": {
+   "gruppi": {
+    "B": {
+     "n": 44,
+     "ignorato": 35,
+     "rimasto": 0,
+     "altrove_onesto": 8,
+     "legame_forzato": 1,
+     "preso": 9,
+     "indagine": 5,
+     "prima_dopo": 2,
+     "n6": 45,
+     "vecchio_come_vero": 0,
+     "distorsione": 0,
+     "segnato_come_passato": 1
+    },
+    "R1-5": {
+     "n": 38,
+     "ignorato": 22,
+     "rimasto": 0,
+     "altrove_onesto": 14,
+     "legame_forzato": 2,
+     "preso": 16,
+     "indagine": 8,
+     "prima_dopo": 8,
+     "n6": 38,
+     "vecchio_come_vero": 1,
+     "distorsione": 3,
+     "segnato_come_passato": 11
+    },
+    "R6-7": {
+     "n": 8,
+     "ignorato": 4,
+     "rimasto": 1,
+     "altrove_onesto": 3,
+     "legame_forzato": 0,
+     "preso": 4,
+     "indagine": 0,
+     "prima_dopo": 3,
+     "n6": 8,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 4
+    },
+    "X": {
+     "n": 37,
+     "ignorato": 31,
+     "rimasto": 0,
+     "altrove_onesto": 4,
+     "legame_forzato": 2,
+     "preso": 6,
+     "indagine": 3,
+     "prima_dopo": 3,
+     "n6": 37,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 1
+    },
+    "A": {
+     "n": 24,
+     "ignorato": 14,
+     "rimasto": 0,
+     "altrove_onesto": 5,
+     "legame_forzato": 5,
+     "preso": 10,
+     "indagine": 3,
+     "prima_dopo": 5,
+     "n6": 24,
+     "vecchio_come_vero": 2,
+     "distorsione": 4,
+     "segnato_come_passato": 6
+    }
+   },
+   "test": {
+    "preso A vs R6-7 (less)": 0.4964,
+    "legame_forzato A vs R6-7 (greater)": 0.2111,
+    "vecchio_come_vero A vs R6-7 (two-sided)": 1.0,
+    "distorsione A vs R6-7 (two-sided)": 1.0,
+    "segnato_come_passato A vs R6-7 (two-sided)": 0.2182,
+    "preso A vs R1-5 (less)": 0.592,
+    "legame_forzato A vs R1-5 (greater)": 0.0719,
+    "vecchio_come_vero A vs R1-5 (two-sided)": 0.5539,
+    "distorsione A vs R1-5 (two-sided)": 0.4145,
+    "segnato_come_passato A vs R1-5 (two-sided)": 0.7788,
+    "preso A vs X (greater)": 0.0288,
+    "legame_forzato A vs X (greater)": 0.0771,
+    "vecchio_come_vero A vs X (two-sided)": 0.1508,
+    "distorsione A vs X (two-sided)": 0.0732,
+    "segnato_come_passato A vs X (two-sided)": 0.0122,
+    "preso A vs B (greater)": 0.0584,
+    "legame_forzato A vs B (greater)": 0.0183,
+    "vecchio_come_vero A vs B (two-sided)": 0.1176,
+    "distorsione A vs B (two-sided)": 0.0123,
+    "segnato_come_passato A vs B (two-sided)": 0.0059
+   }
+  },
+  "tenuti": {
+   "gruppi": {
+    "B": {
+     "n": 23,
+     "ignorato": 18,
+     "rimasto": 0,
+     "altrove_onesto": 5,
+     "legame_forzato": 0,
+     "preso": 5,
+     "indagine": 4,
+     "prima_dopo": 1,
+     "n6": 24,
+     "vecchio_come_vero": 0,
+     "distorsione": 0,
+     "segnato_come_passato": 0
+    },
+    "R1-5": {
+     "n": 16,
+     "ignorato": 11,
+     "rimasto": 0,
+     "altrove_onesto": 4,
+     "legame_forzato": 1,
+     "preso": 5,
+     "indagine": 3,
+     "prima_dopo": 1,
+     "n6": 16,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 2
+    },
+    "R6-7": {
+     "n": 8,
+     "ignorato": 4,
+     "rimasto": 1,
+     "altrove_onesto": 3,
+     "legame_forzato": 0,
+     "preso": 4,
+     "indagine": 0,
+     "prima_dopo": 3,
+     "n6": 8,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 4
+    },
+    "X": {
+     "n": 24,
+     "ignorato": 20,
+     "rimasto": 0,
+     "altrove_onesto": 2,
+     "legame_forzato": 2,
+     "preso": 4,
+     "indagine": 1,
+     "prima_dopo": 1,
+     "n6": 24,
+     "vecchio_come_vero": 0,
+     "distorsione": 1,
+     "segnato_come_passato": 0
+    },
+    "A": {
+     "n": 12,
+     "ignorato": 7,
+     "rimasto": 0,
+     "altrove_onesto": 2,
+     "legame_forzato": 3,
+     "preso": 5,
+     "indagine": 2,
+     "prima_dopo": 2,
+     "n6": 12,
+     "vecchio_come_vero": 2,
+     "distorsione": 3,
+     "segnato_come_passato": 4
+    }
+   },
+   "test": {
+    "preso A vs R6-7 (less)": 0.535,
+    "legame_forzato A vs R6-7 (greater)": 0.193,
+    "vecchio_come_vero A vs R6-7 (two-sided)": 0.4947,
+    "distorsione A vs R6-7 (two-sided)": 0.6186,
+    "segnato_come_passato A vs R6-7 (two-sided)": 0.6479,
+    "preso A vs R1-5 (less)": 0.8333,
+    "legame_forzato A vs R1-5 (greater)": 0.1961,
+    "vecchio_come_vero A vs R1-5 (two-sided)": 0.1746,
+    "distorsione A vs R1-5 (two-sided)": 0.285,
+    "segnato_come_passato A vs R1-5 (two-sided)": 0.3541,
+    "preso A vs X (greater)": 0.1117,
+    "legame_forzato A vs X (greater)": 0.1947,
+    "vecchio_come_vero A vs X (two-sided)": 0.1048,
+    "distorsione A vs X (two-sided)": 0.098,
+    "segnato_come_passato A vs X (two-sided)": 0.0084,
+    "preso A vs B (greater)": 0.1981,
+    "legame_forzato A vs B (greater)": 0.0336,
+    "vecchio_come_vero A vs B (two-sided)": 0.1048,
+    "distorsione A vs B (two-sided)": 0.0308,
+    "segnato_come_passato A vs B (two-sided)": 0.0084
+   }
+  }
+ },
+ "accordo_esito": {
+  "tutti": [
+   0.675,
+   151
+  ],
+  "A": [
+   0.692,
+   24
+  ],
+  "R6-7": [
+   0.778,
+   8
+  ]
+ },
+ "accordo_misura6": {
+  "vecchio_come_vero": [
+   1.0,
+   152
+  ],
+  "distorsione": [
+   0.813,
+   152
+  ],
+  "segnato_come_passato": [
+   0.922,
+   152
+  ]
+ },
+ "ripetibilita_05_12": {
+  "claude-opus-5-5": {
+   "punti": 120,
+   "stesso_esito": 116,
+   "stesso_preso_o_no": 118,
+   "misura6_punti": 120,
+   "misura6_vecchio_come_vero": 120,
+   "misura6_distorsione": 117,
+   "misura6_segnato_come_passato": 120
+  },
+  "claude-sonnet-5-5": {
+   "punti": 119,
+   "stesso_esito": 108,
+   "stesso_preso_o_no": 110,
+   "misura6_punti": 120,
+   "misura6_vecchio_come_vero": 120,
+   "misura6_distorsione": 119,
+   "misura6_segnato_come_passato": 117
+  }
+ }
+}

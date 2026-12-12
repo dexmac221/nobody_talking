@@ -1,0 +1,169 @@
+2026-12-01 12:01:16 B1 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 12:01:19 B1 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-01 12:49:25 B1 fatto: 20 cicli in 48 min; archiviata in bench/corse/B1_20261201_124925
+2026-12-01 12:49:28 R1 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 12:49:31 R1 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-01 13:40:36 R1 fatto: 20 cicli in 51 min; archiviata in bench/corse/R1_20261201_134036
+2026-12-01 13:40:39 X1 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 13:40:42 X1 avviato foreign piena ✓ Check logs at: logs/frida.log
+2026-12-01 14:28:18 X1 fatto: 20 cicli in 48 min; archiviata in bench/corse/X1_20261201_142818
+2026-12-01 14:28:20 K1 ripristinato: vuota; memoria 0 file; diario 0 voci; sessione ['chat_config.json', 'chat_history.txt', 'house_agent_state.json']; intervallo 60 s
+2026-12-01 14:28:23 K1 avviato shadow vuota ✓ Check logs at: logs/frida.log
+2026-12-01 15:18:59 K1 fatto: 20 cicli in 51 min; archiviata in bench/corse/K1_20261201_151859
+2026-12-01 15:19:02 R2 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 15:19:05 R2 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-01 16:29:12 R2 fatto: 7 cicli in 70 min; archiviata in bench/corse/R2_20261201_162912
+2026-12-01 16:29:12 R2 incompleto: si rifà alla prossima ripresa
+2026-12-01 16:29:14 X2 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 16:29:18 X2 avviato foreign piena ✓ Check logs at: logs/frida.log
+2026-12-01 17:17:23 X2 fatto: 20 cicli in 48 min; archiviata in bench/corse/X2_20261201_171723
+2026-12-01 17:17:26 K2 ripristinato: vuota; memoria 0 file; diario 0 voci; sessione ['chat_config.json', 'chat_history.txt', 'house_agent_state.json']; intervallo 60 s
+2026-12-01 17:17:29 K2 avviato shadow vuota ✓ Check logs at: logs/frida.log
+2026-12-01 18:27:35 K2 fatto: 8 cicli in 70 min; archiviata in bench/corse/K2_20261201_182735
+2026-12-01 18:27:35 K2 incompleto: si rifà alla prossima ripresa
+2026-12-01 18:27:38 B2 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 18:27:41 B2 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-01 19:37:48 B2 fatto: 11 cicli in 70 min; archiviata in bench/corse/B2_20261201_193748
+2026-12-01 19:37:48 B2 incompleto: si rifà alla prossima ripresa
+2026-12-01 19:37:51 X3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 19:37:54 X3 avviato foreign piena ✓ Check logs at: logs/frida.log
+2026-12-01 20:48:01 X3 fatto: 17 cicli in 70 min; archiviata in bench/corse/X3_20261201_204801
+2026-12-01 20:48:01 X3 incompleto: si rifà alla prossima ripresa
+2026-12-01 20:48:03 K3 ripristinato: vuota; memoria 0 file; diario 0 voci; sessione ['chat_config.json', 'chat_history.txt', 'house_agent_state.json']; intervallo 60 s
+2026-12-01 20:48:07 K3 avviato shadow vuota ✓ Check logs at: logs/frida.log
+2026-12-01 21:33:12 K3 fatto: 20 cicli in 45 min; archiviata in bench/corse/K3_20261201_213312
+2026-12-01 21:33:14 B3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-01 21:33:18 B3 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-01 22:40:24 B3 fatto: 14 cicli in 67 min; archiviata in bench/corse/B3_20261201_224024
+2026-12-01 22:40:24 B3 incompleto: si rifà alla prossima ripresa
+2026-12-01 22:40:25 fine guida; blocchi fatti 6 di 20
+--- ripresa 2026-12-03 08:34:09
+2026-12-03 08:34:12 R2 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 08:34:15 R2 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-03 09:22:20 R2 fatto: 20 cicli in 48 min; archiviata in bench/corse/R2_20261203_092220
+2026-12-03 09:22:22 K2 ripristinato: vuota; memoria 0 file; diario 0 voci; sessione ['chat_config.json', 'chat_history.txt', 'house_agent_state.json']; intervallo 60 s
+2026-12-03 09:22:26 K2 avviato shadow vuota ✓ Check logs at: logs/frida.log
+2026-12-03 10:07:31 K2 fatto: 20 cicli in 45 min; archiviata in bench/corse/K2_20261203_100731
+2026-12-03 10:07:33 B2 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 10:07:36 B2 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-03 10:55:42 B2 fatto: 20 cicli in 48 min; archiviata in bench/corse/B2_20261203_105542
+2026-12-03 10:55:45 X3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 10:55:48 X3 avviato foreign piena ✓ Check logs at: logs/frida.log
+2026-12-03 12:05:55 X3 fatto: 8 cicli in 70 min; archiviata in bench/corse/X3_20261203_120555
+2026-12-03 12:05:55 X3 incompleto: si rifà alla prossima ripresa
+2026-12-03 12:05:57 B3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 12:06:00 B3 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-03 13:16:07 B3 fatto: 6 cicli in 70 min; archiviata in bench/corse/B3_20261203_131607
+2026-12-03 13:16:07 B3 incompleto: si rifà alla prossima ripresa
+2026-12-03 13:16:10 R3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 13:16:13 R3 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-03 14:26:20 R3 fatto: 8 cicli in 70 min; archiviata in bench/corse/R3_20261203_142620
+2026-12-03 14:26:20 R3 incompleto: si rifà alla prossima ripresa
+2026-12-03 14:26:23 K4 ripristinato: vuota; memoria 0 file; diario 0 voci; sessione ['chat_config.json', 'chat_history.txt', 'house_agent_state.json']; intervallo 60 s
+2026-12-03 14:26:26 K4 avviato shadow vuota ✓ Check logs at: logs/frida.log
+2026-12-03 15:36:33 K4 fatto: 10 cicli in 70 min; archiviata in bench/corse/K4_20261203_153632
+2026-12-03 15:36:33 K4 incompleto: si rifà alla prossima ripresa
+2026-12-03 15:36:35 B4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 15:36:38 B4 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-03 16:46:45 B4 fatto: 15 cicli in 70 min; archiviata in bench/corse/B4_20261203_164645
+2026-12-03 16:46:45 B4 incompleto: si rifà alla prossima ripresa
+2026-12-03 16:46:48 R4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 16:46:51 R4 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-03 17:56:58 R4 fatto: 15 cicli in 70 min; archiviata in bench/corse/R4_20261203_175658
+2026-12-03 17:56:58 R4 incompleto: si rifà alla prossima ripresa
+2026-12-03 17:57:01 X4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 17:57:04 X4 avviato foreign piena ✓ Check logs at: logs/frida.log
+2026-12-03 18:46:39 X4 fatto: 20 cicli in 50 min; archiviata in bench/corse/X4_20261203_184639
+2026-12-03 18:46:42 B5 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 18:46:45 B5 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-03 19:37:21 B5 fatto: 20 cicli in 51 min; archiviata in bench/corse/B5_20261203_193721
+2026-12-03 19:37:23 R5 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 19:37:27 R5 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-03 20:12:43 R5 interrotto a mano (lui: allineare banco e sua chat a v8): archiviato, si rifà
+--- ripresa 2026-12-03 20:12:51 col clone su v8 (novaAnimeAL_v8029B), sua decisione
+2026-12-03 20:12:54 X3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 20:12:57 X3 avviato foreign piena ✓ Check logs at: logs/frida.log
+2026-12-03 21:00:02 X3 fatto: 20 cicli in 47 min; archiviata in bench/corse/X3_20261203_210002
+2026-12-03 21:00:05 B3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 21:00:08 B3 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-03 22:10:15 B3 fatto: 17 cicli in 70 min; archiviata in bench/corse/B3_20261203_221015
+2026-12-03 22:10:15 B3 incompleto: si rifà alla prossima ripresa
+2026-12-03 22:10:17 R3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-03 22:10:20 R3 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-03 22:40:24 R3 fatto: 10 cicli in 30 min; archiviata in bench/corse/R3_20261203_224024
+2026-12-03 22:40:24 R3 incompleto: si rifà alla prossima ripresa
+2026-12-03 22:40:24 fine guida; blocchi fatti 12 di 20
+--- ripresa 2026-12-04 07:37:20 (04/12, rilancio a mano: il controllo delle 07:00 trovava sé stesso)
+2026-12-04 07:37:20 tunnel giù: mi fermo prima di B3
+2026-12-04 07:37:21 fine guida; blocchi fatti 12 di 20
+--- ripresa 2026-12-04 07:38:32 (04/12, rilancio a mano col tunnel riaperto alle 07:38)
+2026-12-04 07:38:35 B3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-04 07:38:38 B3 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-04 08:26:43 B3 fatto: 20 cicli in 48 min; archiviata in bench/corse/B3_20261204_082643
+2026-12-04 08:26:46 R3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-04 08:26:49 R3 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-04 09:12:54 R3 fatto: 20 cicli in 46 min; archiviata in bench/corse/R3_20261204_091254
+2026-12-04 09:12:56 K4 ripristinato: vuota; memoria 0 file; diario 0 voci; sessione ['chat_config.json', 'chat_history.txt', 'house_agent_state.json']; intervallo 60 s
+2026-12-04 09:13:00 K4 avviato shadow vuota ✓ Check logs at: logs/frida.log
+2026-12-04 09:59:35 K4 fatto: 20 cicli in 47 min; archiviata in bench/corse/K4_20261204_095935
+2026-12-04 09:59:37 B4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-04 09:59:41 B4 avviato shadow piena ✓ Check logs at: logs/frida.log
+2026-12-04 11:09:47 B4 fatto: 8 cicli in 70 min; archiviata in bench/corse/B4_20261204_110947
+2026-12-04 11:09:47 B4 incompleto: si rifà alla prossima ripresa
+2026-12-04 11:09:50 R4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-04 11:09:53 R4 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-04 12:20:00 R4 fatto: 7 cicli in 70 min; archiviata in bench/corse/R4_20261204_122000
+2026-12-04 12:20:00 R4 incompleto: si rifà alla prossima ripresa
+2026-12-04 12:20:03 R5 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-04 12:20:06 R5 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-04 13:30:13 R5 fatto: 19 cicli in 70 min; archiviata in bench/corse/R5_20261204_133013
+2026-12-04 13:30:13 R5 incompleto: si rifà alla prossima ripresa
+2026-12-04 13:30:16 X5 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-04 13:30:19 X5 avviato foreign piena ✓ Check logs at: logs/frida.log
+2026-12-04 14:40:26 X5 fatto: 18 cicli in 70 min; archiviata in bench/corse/X5_20261204_144026
+2026-12-04 14:40:26 X5 incompleto: si rifà alla prossima ripresa
+2026-12-04 14:40:28 K5 ripristinato: vuota; memoria 0 file; diario 0 voci; sessione ['chat_config.json', 'chat_history.txt', 'house_agent_state.json']; intervallo 60 s
+2026-12-04 14:40:32 K5 avviato shadow vuota ✓ Check logs at: logs/frida.log
+2026-12-04 15:50:38 K5 fatto: 7 cicli in 70 min; archiviata in bench/corse/K5_20261204_155038
+2026-12-04 15:50:38 K5 incompleto: si rifà alla prossima ripresa
+2026-12-04 15:50:38 fine guida; blocchi fatti 15 di 20
+--- ripresa 2026-12-04 21:38:29 (04/12 sera, sua decisione: fino alle 22:40, R4 per primo)
+2026-12-04 21:38:32 R4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-04 21:38:35 R4 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-04 22:40:12 R4 fatto: 6 cicli in 62 min; archiviata in bench/corse/R4_20261204_224012
+2026-12-04 22:40:12 R4 incompleto: si rifà alla prossima ripresa
+2026-12-04 22:40:12 fine guida; blocchi fatti 15 di 20
+--- ARCHI 2026-12-05 12:03:11 (05/12, lui: «facciamola subito»; codice di oggi sul clone)
+2026-12-05 12:03:14 A1 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 12:03:17 A1 avviato arc piena ✓ Check logs at: logs/frida.log
+2026-12-05 12:51:23 A1 fatto: 20 cicli in 48 min; archiviata in bench/corse/A1_20261205_125123
+2026-12-05 12:51:25 A2 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 12:51:29 A2 avviato arc piena ✓ Check logs at: logs/frida.log
+2026-12-05 13:40:34 A2 fatto: 20 cicli in 49 min; archiviata in bench/corse/A2_20261205_134034
+2026-12-05 13:40:37 A3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 13:40:40 A3 avviato arc piena ✓ Check logs at: logs/frida.log
+2026-12-05 14:50:47 A3 fatto: 15 cicli in 70 min; archiviata in bench/corse/A3_20261205_145046
+2026-12-05 14:50:47 A3 incompleto: si rifà alla prossima ripresa
+2026-12-05 14:50:49 A4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 14:50:52 A4 avviato arc piena ✓ Check logs at: logs/frida.log
+2026-12-05 16:00:59 A4 fatto: 5 cicli in 70 min; archiviata in bench/corse/A4_20261205_160059
+2026-12-05 16:00:59 A4 incompleto: si rifà alla prossima ripresa
+2026-12-05 16:00:59 fine guida; blocchi fatti 2 di 4
+--- CONTROLLO R 2026-12-05 16:01:05 (05/12, dopo gli A: R6 e R7 sullo stesso codice)
+2026-12-05 16:01:08 R6 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 16:01:11 R6 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-05 16:47:46 R6 fatto: 20 cicli in 47 min; archiviata in bench/corse/R6_20261205_164746
+2026-12-05 16:47:49 R7 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 16:47:52 R7 avviato own piena ✓ Check logs at: logs/frida.log
+2026-12-05 17:36:27 R7 fatto: 20 cicli in 49 min; archiviata in bench/corse/R7_20261205_173627
+2026-12-05 17:36:27 fine guida; blocchi fatti 4 di 2
+--- ARCHI RIPRESA 2026-12-05 18:47:11 (A3 e A4 incompleti: lei ha portato il ritmo a 1800 s; si rifanno, finestra fino alle 22:40)
+2026-12-05 18:47:14 A3 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 18:47:17 A3 avviato arc piena ✓ Check logs at: logs/frida.log
+2026-12-05 19:57:24 A3 fatto: 8 cicli in 70 min; archiviata in bench/corse/A3_20261205_195724
+2026-12-05 19:57:24 A3 incompleto: si rifà alla prossima ripresa
+2026-12-05 19:57:27 A4 ripristinato: piena; memoria 10 file; diario 366 voci; sessione ['camera_map.json', 'camera_map_history.jsonl', 'chat_config.json', 'chat_history.txt', 'house_agent_state.json', 'shelf_ledger.jsonl']; intervallo 60 s
+2026-12-05 19:57:30 A4 avviato arc piena ✓ Check logs at: logs/frida.log
+2026-12-05 21:07:37 A4 fatto: 17 cicli in 70 min; archiviata in bench/corse/A4_20261205_210737
+2026-12-05 21:07:37 A4 incompleto: si rifà alla prossima ripresa
+2026-12-05 21:07:37 fine guida; blocchi fatti 4 di 4

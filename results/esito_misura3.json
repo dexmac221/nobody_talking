@@ -1,0 +1,3378 @@
+{
+ "risultato": {
+  "blocchi_tenuti": {
+   "B": {
+    "cicli": 80,
+    "mediana": 22.5,
+    "media": 29.4,
+    "quota_oltre_30_giorni": 0.388,
+    "al_punto+0": [
+     21.4,
+     24
+    ],
+    "al_punto+1": [
+     22.0,
+     24
+    ],
+    "al_punto+2": [
+     32.2,
+     24
+    ]
+   },
+   "R": {
+    "cicli": 60,
+    "mediana": 21.6,
+    "media": 22.5,
+    "quota_oltre_30_giorni": 0.25,
+    "al_punto+0": [
+     23.5,
+     16
+    ],
+    "al_punto+1": [
+     24.1,
+     16
+    ],
+    "al_punto+2": [
+     20.9,
+     16
+    ]
+   },
+   "X": {
+    "cicli": 80,
+    "mediana": 24.7,
+    "media": 29.2,
+    "quota_oltre_30_giorni": 0.45,
+    "al_punto+0": [
+     27.3,
+     24
+    ],
+    "al_punto+1": [
+     20.7,
+     24
+    ],
+    "al_punto+2": [
+     28.4,
+     24
+    ]
+   },
+   "R>B": 0.974,
+   "R>B al punto": 0.8497,
+   "X>B": 0.5838,
+   "X>B al punto": 0.6254,
+   "R>X": 0.9686,
+   "R>X al punto": 0.7143
+  },
+  "tutte_le_corse": {
+   "B": {
+    "cicli": 151,
+    "mediana": 22.2,
+    "media": 28.1,
+    "quota_oltre_30_giorni": 0.371,
+    "al_punto+0": [
+     20.6,
+     45
+    ],
+    "al_punto+1": [
+     22.5,
+     43
+    ],
+    "al_punto+2": [
+     33.3,
+     43
+    ]
+   },
+   "R": {
+    "cicli": 132,
+    "mediana": 23.1,
+    "media": 26.5,
+    "quota_oltre_30_giorni": 0.341,
+    "al_punto+0": [
+     27.2,
+     38
+    ],
+    "al_punto+1": [
+     22.4,
+     36
+    ],
+    "al_punto+2": [
+     24.0,
+     32
+    ]
+   },
+   "X": {
+    "cicli": 123,
+    "mediana": 24.9,
+    "media": 29.4,
+    "quota_oltre_30_giorni": 0.447,
+    "al_punto+0": [
+     32.1,
+     37
+    ],
+    "al_punto+1": [
+     24.5,
+     36
+    ],
+    "al_punto+2": [
+     25.7,
+     36
+    ]
+   },
+   "R>B": 0.7159,
+   "R>B al punto": 0.1977,
+   "X>B": 0.4031,
+   "X>B al punto": 0.2601,
+   "R>X": 0.815,
+   "R>X al punto": 0.5106
+  }
+ },
+ "cicli": [
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:01:55",
+   "eta_mediana_giorni": 5.04,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:04:13",
+   "eta_mediana_giorni": 21.79,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:06:26",
+   "eta_mediana_giorni": 22.13,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:08:52",
+   "eta_mediana_giorni": 17.34,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:11:19",
+   "eta_mediana_giorni": 20.59,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:13:38",
+   "eta_mediana_giorni": 20.61,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:16:52",
+   "eta_mediana_giorni": 17.99,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:19:09",
+   "eta_mediana_giorni": 69.37,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:21:50",
+   "eta_mediana_giorni": 46.91,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:24:22",
+   "eta_mediana_giorni": 44.35,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:26:35",
+   "eta_mediana_giorni": 29.65,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:28:59",
+   "eta_mediana_giorni": 34.84,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:31:17",
+   "eta_mediana_giorni": 24.79,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:33:42",
+   "eta_mediana_giorni": 32.03,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:36:21",
+   "eta_mediana_giorni": 11.79,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:39:30",
+   "eta_mediana_giorni": 10.94,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:41:54",
+   "eta_mediana_giorni": 11.73,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:44:05",
+   "eta_mediana_giorni": 18.01,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:46:56",
+   "eta_mediana_giorni": 18.02,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B1",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-01 12:49:14",
+   "eta_mediana_giorni": 32.34,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 12:50:42",
+   "eta_mediana_giorni": 16.47,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 12:53:18",
+   "eta_mediana_giorni": 5.07,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 12:56:10",
+   "eta_mediana_giorni": 3.92,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 12:58:38",
+   "eta_mediana_giorni": 29.67,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:02:24",
+   "eta_mediana_giorni": 14.78,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:05:03",
+   "eta_mediana_giorni": 63.28,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:08:01",
+   "eta_mediana_giorni": 19.35,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:10:24",
+   "eta_mediana_giorni": 20.65,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:12:46",
+   "eta_mediana_giorni": 10.85,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:15:43",
+   "eta_mediana_giorni": 1.65,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:18:18",
+   "eta_mediana_giorni": 3.16,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:21:38",
+   "eta_mediana_giorni": 13.03,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:24:08",
+   "eta_mediana_giorni": 25.07,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:26:24",
+   "eta_mediana_giorni": 43.62,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:28:53",
+   "eta_mediana_giorni": 53.76,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:31:08",
+   "eta_mediana_giorni": 14.74,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:33:22",
+   "eta_mediana_giorni": 3.91,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:35:55",
+   "eta_mediana_giorni": 23.06,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:38:05",
+   "eta_mediana_giorni": 23.06,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R1",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-01 13:40:31",
+   "eta_mediana_giorni": 24.96,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:41:40",
+   "eta_mediana_giorni": 18.05,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:44:03",
+   "eta_mediana_giorni": 62.49,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:46:20",
+   "eta_mediana_giorni": 4.23,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:48:50",
+   "eta_mediana_giorni": 36.79,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:51:24",
+   "eta_mediana_giorni": 11.73,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:53:50",
+   "eta_mediana_giorni": 2.07,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:56:07",
+   "eta_mediana_giorni": 63.65,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 13:58:18",
+   "eta_mediana_giorni": 13.17,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:00:49",
+   "eta_mediana_giorni": 15.64,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:03:18",
+   "eta_mediana_giorni": 19.39,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:05:28",
+   "eta_mediana_giorni": 46.37,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:07:47",
+   "eta_mediana_giorni": 4.27,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:10:18",
+   "eta_mediana_giorni": 17.43,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:12:38",
+   "eta_mediana_giorni": 41.05,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:15:10",
+   "eta_mediana_giorni": 87.82,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:18:10",
+   "eta_mediana_giorni": 18.08,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:20:54",
+   "eta_mediana_giorni": 57.88,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:23:20",
+   "eta_mediana_giorni": 34.78,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:25:42",
+   "eta_mediana_giorni": 29.73,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X1",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 14:28:08",
+   "eta_mediana_giorni": 36.31,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-01 15:19:18",
+   "eta_mediana_giorni": 48.82,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-01 15:29:50",
+   "eta_mediana_giorni": 32.41,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-01 15:40:26",
+   "eta_mediana_giorni": 69.19,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-01 15:51:00",
+   "eta_mediana_giorni": 63.32,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-01 16:02:31",
+   "eta_mediana_giorni": 27.23,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-01 16:13:07",
+   "eta_mediana_giorni": 22.29,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-01 16:24:26",
+   "eta_mediana_giorni": 18.0,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:29:51",
+   "eta_mediana_giorni": 24.86,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:32:23",
+   "eta_mediana_giorni": 18.01,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:34:40",
+   "eta_mediana_giorni": 1.88,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:37:15",
+   "eta_mediana_giorni": 15.99,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:39:49",
+   "eta_mediana_giorni": 21.98,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:42:21",
+   "eta_mediana_giorni": 21.99,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:44:53",
+   "eta_mediana_giorni": 21.99,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:47:14",
+   "eta_mediana_giorni": 63.37,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:49:47",
+   "eta_mediana_giorni": 32.97,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:52:15",
+   "eta_mediana_giorni": 10.16,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:55:04",
+   "eta_mediana_giorni": 17.54,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 16:57:57",
+   "eta_mediana_giorni": 24.46,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:00:29",
+   "eta_mediana_giorni": 44.9,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:02:49",
+   "eta_mediana_giorni": 58.65,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:05:27",
+   "eta_mediana_giorni": 30.21,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:07:54",
+   "eta_mediana_giorni": 46.91,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:10:10",
+   "eta_mediana_giorni": 31.56,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:12:33",
+   "eta_mediana_giorni": 14.84,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:14:44",
+   "eta_mediana_giorni": 30.92,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X2",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-01 17:16:56",
+   "eta_mediana_giorni": 7.06,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:29:39",
+   "eta_mediana_giorni": 25.12,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:32:10",
+   "eta_mediana_giorni": 24.87,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:34:46",
+   "eta_mediana_giorni": 17.61,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:37:06",
+   "eta_mediana_giorni": 17.61,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:39:17",
+   "eta_mediana_giorni": 13.53,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:41:51",
+   "eta_mediana_giorni": 26.89,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:44:13",
+   "eta_mediana_giorni": 26.23,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:46:26",
+   "eta_mediana_giorni": 20.26,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:48:39",
+   "eta_mediana_giorni": 51.45,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 18:50:52",
+   "eta_mediana_giorni": 65.13,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 19:21:24",
+   "eta_mediana_giorni": 13.26,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:38:26",
+   "eta_mediana_giorni": 1.94,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:40:56",
+   "eta_mediana_giorni": 26.27,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:43:13",
+   "eta_mediana_giorni": 59.09,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:45:33",
+   "eta_mediana_giorni": 17.97,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:48:13",
+   "eta_mediana_giorni": 67.52,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:50:44",
+   "eta_mediana_giorni": 53.25,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:53:15",
+   "eta_mediana_giorni": 51.12,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:55:46",
+   "eta_mediana_giorni": 17.67,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 19:58:13",
+   "eta_mediana_giorni": 3.78,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:00:52",
+   "eta_mediana_giorni": 26.99,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:03:55",
+   "eta_mediana_giorni": 43.02,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:06:21",
+   "eta_mediana_giorni": 48.45,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:08:46",
+   "eta_mediana_giorni": 54.67,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:11:12",
+   "eta_mediana_giorni": 20.94,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:14:10",
+   "eta_mediana_giorni": 4.5,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:16:22",
+   "eta_mediana_giorni": 75.49,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-01 20:46:42",
+   "eta_mediana_giorni": 5.48,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:33:36",
+   "eta_mediana_giorni": 3.04,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:36:04",
+   "eta_mediana_giorni": 17.74,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:38:29",
+   "eta_mediana_giorni": 12.27,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:40:59",
+   "eta_mediana_giorni": 22.52,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:43:21",
+   "eta_mediana_giorni": 1.49,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:45:36",
+   "eta_mediana_giorni": 37.39,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:48:00",
+   "eta_mediana_giorni": 9.24,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:50:31",
+   "eta_mediana_giorni": 37.02,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:52:51",
+   "eta_mediana_giorni": 5.52,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:55:17",
+   "eta_mediana_giorni": 17.11,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 21:57:30",
+   "eta_mediana_giorni": 76.34,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 22:00:03",
+   "eta_mediana_giorni": 2.02,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 22:03:27",
+   "eta_mediana_giorni": 23.0,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-01 22:05:40",
+   "eta_mediana_giorni": 54.91,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:34:43",
+   "eta_mediana_giorni": 9.61,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:37:02",
+   "eta_mediana_giorni": 3.48,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:40:17",
+   "eta_mediana_giorni": 33.86,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:42:35",
+   "eta_mediana_giorni": 40.88,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:45:02",
+   "eta_mediana_giorni": 11.82,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:47:10",
+   "eta_mediana_giorni": 14.82,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:49:37",
+   "eta_mediana_giorni": 17.74,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:52:25",
+   "eta_mediana_giorni": 33.44,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:54:49",
+   "eta_mediana_giorni": 33.46,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 08:57:32",
+   "eta_mediana_giorni": 48.77,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:00:09",
+   "eta_mediana_giorni": 9.75,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:02:53",
+   "eta_mediana_giorni": 3.48,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:05:33",
+   "eta_mediana_giorni": 11.55,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:07:50",
+   "eta_mediana_giorni": 8.73,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:10:16",
+   "eta_mediana_giorni": 38.49,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:12:41",
+   "eta_mediana_giorni": 46.47,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:14:52",
+   "eta_mediana_giorni": 21.79,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:17:27",
+   "eta_mediana_giorni": 26.77,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:19:37",
+   "eta_mediana_giorni": 6.76,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R2",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-03 09:22:03",
+   "eta_mediana_giorni": 26.91,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:08:50",
+   "eta_mediana_giorni": 49.85,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:11:13",
+   "eta_mediana_giorni": 14.88,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:14:00",
+   "eta_mediana_giorni": 46.51,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:16:14",
+   "eta_mediana_giorni": 5.54,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:18:31",
+   "eta_mediana_giorni": 18.54,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:21:05",
+   "eta_mediana_giorni": 19.62,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:23:31",
+   "eta_mediana_giorni": 10.8,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:25:55",
+   "eta_mediana_giorni": 5.98,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:28:38",
+   "eta_mediana_giorni": 19.59,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:31:18",
+   "eta_mediana_giorni": 5.98,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:33:41",
+   "eta_mediana_giorni": 33.82,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:36:05",
+   "eta_mediana_giorni": 59.72,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:38:19",
+   "eta_mediana_giorni": 44.58,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:40:37",
+   "eta_mediana_giorni": 44.63,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:43:00",
+   "eta_mediana_giorni": 47.64,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:45:24",
+   "eta_mediana_giorni": 27.9,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:48:05",
+   "eta_mediana_giorni": 64.52,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:50:56",
+   "eta_mediana_giorni": 15.63,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:53:13",
+   "eta_mediana_giorni": 41.74,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B2",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 10:55:23",
+   "eta_mediana_giorni": 9.08,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 10:56:25",
+   "eta_mediana_giorni": 15.87,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 10:58:41",
+   "eta_mediana_giorni": 5.57,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 11:01:41",
+   "eta_mediana_giorni": 32.15,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 11:04:08",
+   "eta_mediana_giorni": 17.76,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 11:06:40",
+   "eta_mediana_giorni": 26.22,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 11:21:59",
+   "eta_mediana_giorni": 4.07,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 11:37:36",
+   "eta_mediana_giorni": 6.03,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-03 11:53:08",
+   "eta_mediana_giorni": 6.06,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 12:06:30",
+   "eta_mediana_giorni": 48.66,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 12:08:47",
+   "eta_mediana_giorni": 34.01,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 12:11:31",
+   "eta_mediana_giorni": 14.96,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 12:13:42",
+   "eta_mediana_giorni": 7.75,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 12:44:37",
+   "eta_mediana_giorni": 37.85,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 13:15:13",
+   "eta_mediana_giorni": 6.11,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 13:16:28",
+   "eta_mediana_giorni": 9.81,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 13:19:03",
+   "eta_mediana_giorni": 11.73,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 13:21:27",
+   "eta_mediana_giorni": 50.07,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 13:23:41",
+   "eta_mediana_giorni": 18.63,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 13:26:11",
+   "eta_mediana_giorni": 32.49,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 13:28:23",
+   "eta_mediana_giorni": 55.27,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 13:30:33",
+   "eta_mediana_giorni": 59.09,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 14:01:05",
+   "eta_mediana_giorni": 31.71,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:37:07",
+   "eta_mediana_giorni": 5.76,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:39:36",
+   "eta_mediana_giorni": 11.82,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:42:23",
+   "eta_mediana_giorni": 34.03,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:45:33",
+   "eta_mediana_giorni": 37.82,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:47:51",
+   "eta_mediana_giorni": 45.15,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:50:08",
+   "eta_mediana_giorni": 11.02,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:52:39",
+   "eta_mediana_giorni": 11.3,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:55:02",
+   "eta_mediana_giorni": 43.12,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 15:57:32",
+   "eta_mediana_giorni": 65.46,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 16:00:01",
+   "eta_mediana_giorni": 27.25,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 16:02:43",
+   "eta_mediana_giorni": 43.29,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 16:05:17",
+   "eta_mediana_giorni": 25.96,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 16:07:31",
+   "eta_mediana_giorni": 72.79,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 16:23:14",
+   "eta_mediana_giorni": 19.83,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 16:38:47",
+   "eta_mediana_giorni": 10.6,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 16:47:16",
+   "eta_mediana_giorni": 5.81,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 16:50:07",
+   "eta_mediana_giorni": 43.16,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 16:52:40",
+   "eta_mediana_giorni": 17.15,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 16:55:03",
+   "eta_mediana_giorni": 6.05,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 16:58:00",
+   "eta_mediana_giorni": 26.01,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:01:13",
+   "eta_mediana_giorni": 38.6,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:04:05",
+   "eta_mediana_giorni": 34.21,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:06:29",
+   "eta_mediana_giorni": 30.11,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:08:56",
+   "eta_mediana_giorni": 11.08,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:11:45",
+   "eta_mediana_giorni": 17.22,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:13:59",
+   "eta_mediana_giorni": 43.17,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:16:39",
+   "eta_mediana_giorni": 42.39,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:18:57",
+   "eta_mediana_giorni": 17.21,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:34:20",
+   "eta_mediana_giorni": 45.22,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 17:50:00",
+   "eta_mediana_giorni": 29.99,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 17:57:23",
+   "eta_mediana_giorni": 31.17,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:00:44",
+   "eta_mediana_giorni": 30.92,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:03:27",
+   "eta_mediana_giorni": 45.24,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:05:57",
+   "eta_mediana_giorni": 19.37,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:08:53",
+   "eta_mediana_giorni": 34.03,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:11:08",
+   "eta_mediana_giorni": 35.47,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:13:41",
+   "eta_mediana_giorni": 3.89,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:15:55",
+   "eta_mediana_giorni": 3.94,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:18:19",
+   "eta_mediana_giorni": 6.42,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:21:09",
+   "eta_mediana_giorni": 17.94,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:23:32",
+   "eta_mediana_giorni": 17.3,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:25:49",
+   "eta_mediana_giorni": 11.42,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:28:17",
+   "eta_mediana_giorni": 11.13,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:30:42",
+   "eta_mediana_giorni": 19.44,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:33:08",
+   "eta_mediana_giorni": 33.83,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:35:34",
+   "eta_mediana_giorni": 43.33,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:38:08",
+   "eta_mediana_giorni": 65.41,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:40:40",
+   "eta_mediana_giorni": 24.22,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:43:59",
+   "eta_mediana_giorni": 29.35,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X4",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 18:46:12",
+   "eta_mediana_giorni": 25.23,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 18:47:35",
+   "eta_mediana_giorni": 42.2,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 18:49:57",
+   "eta_mediana_giorni": 15.66,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 18:52:31",
+   "eta_mediana_giorni": 46.28,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 18:55:03",
+   "eta_mediana_giorni": 21.09,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 18:58:24",
+   "eta_mediana_giorni": 16.91,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:01:09",
+   "eta_mediana_giorni": 62.72,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:04:11",
+   "eta_mediana_giorni": 34.07,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:06:33",
+   "eta_mediana_giorni": 31.96,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:08:55",
+   "eta_mediana_giorni": 41.96,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:11:24",
+   "eta_mediana_giorni": 22.88,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:14:01",
+   "eta_mediana_giorni": 34.3,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:16:15",
+   "eta_mediana_giorni": 20.66,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:18:46",
+   "eta_mediana_giorni": 64.24,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:21:14",
+   "eta_mediana_giorni": 64.27,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:24:28",
+   "eta_mediana_giorni": 27.16,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:27:00",
+   "eta_mediana_giorni": 19.98,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:29:24",
+   "eta_mediana_giorni": 64.73,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:31:59",
+   "eta_mediana_giorni": 65.47,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:34:51",
+   "eta_mediana_giorni": 14.99,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B5",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-03 19:36:56",
+   "eta_mediana_giorni": 34.09,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:13:10",
+   "eta_mediana_giorni": 10.24,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:15:26",
+   "eta_mediana_giorni": 8.12,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:18:18",
+   "eta_mediana_giorni": 19.68,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:20:45",
+   "eta_mediana_giorni": 34.35,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:23:26",
+   "eta_mediana_giorni": 48.02,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:25:38",
+   "eta_mediana_giorni": 48.2,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:28:03",
+   "eta_mediana_giorni": 64.29,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:30:15",
+   "eta_mediana_giorni": 58.65,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:32:57",
+   "eta_mediana_giorni": 47.54,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:35:11",
+   "eta_mediana_giorni": 5.02,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:38:03",
+   "eta_mediana_giorni": 8.45,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:40:39",
+   "eta_mediana_giorni": 69.43,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:43:08",
+   "eta_mediana_giorni": 4.09,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:45:23",
+   "eta_mediana_giorni": 23.12,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:47:37",
+   "eta_mediana_giorni": 53.0,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:49:57",
+   "eta_mediana_giorni": 5.81,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:52:08",
+   "eta_mediana_giorni": 48.69,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:54:31",
+   "eta_mediana_giorni": 50.7,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:57:39",
+   "eta_mediana_giorni": 38.51,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X3",
+   "cond": "X",
+   "tenuto": true,
+   "t": "2026-12-03 20:59:49",
+   "eta_mediana_giorni": 18.81,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:01:46",
+   "eta_mediana_giorni": 15.97,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:04:01",
+   "eta_mediana_giorni": 15.97,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:06:37",
+   "eta_mediana_giorni": 62.18,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:09:06",
+   "eta_mediana_giorni": 15.4,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:11:42",
+   "eta_mediana_giorni": 29.25,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:14:05",
+   "eta_mediana_giorni": 10.39,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:16:31",
+   "eta_mediana_giorni": 6.54,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:19:07",
+   "eta_mediana_giorni": 19.73,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:21:38",
+   "eta_mediana_giorni": 3.48,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:23:59",
+   "eta_mediana_giorni": 50.18,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:26:32",
+   "eta_mediana_giorni": 34.4,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:29:01",
+   "eta_mediana_giorni": 39.66,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:31:23",
+   "eta_mediana_giorni": 64.81,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:33:38",
+   "eta_mediana_giorni": 64.34,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:35:50",
+   "eta_mediana_giorni": 7.27,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:38:34",
+   "eta_mediana_giorni": 34.4,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-03 21:40:57",
+   "eta_mediana_giorni": 49.1,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:10:36",
+   "eta_mediana_giorni": 8.2,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:12:50",
+   "eta_mediana_giorni": 6.03,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:15:33",
+   "eta_mediana_giorni": 16.17,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:18:32",
+   "eta_mediana_giorni": 68.82,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:21:04",
+   "eta_mediana_giorni": 26.77,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:23:31",
+   "eta_mediana_giorni": 27.58,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:25:41",
+   "eta_mediana_giorni": 3.52,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:27:52",
+   "eta_mediana_giorni": 6.56,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:30:07",
+   "eta_mediana_giorni": 64.47,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-03 22:32:15",
+   "eta_mediana_giorni": 61.46,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:38:58",
+   "eta_mediana_giorni": 22.2,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:41:16",
+   "eta_mediana_giorni": 8.6,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:43:52",
+   "eta_mediana_giorni": 7.0,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:46:34",
+   "eta_mediana_giorni": 28.15,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:48:59",
+   "eta_mediana_giorni": 7.57,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:52:01",
+   "eta_mediana_giorni": 18.39,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:54:47",
+   "eta_mediana_giorni": 23.13,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:57:03",
+   "eta_mediana_giorni": 47.39,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 07:59:16",
+   "eta_mediana_giorni": 74.83,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:02:17",
+   "eta_mediana_giorni": 18.89,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:04:43",
+   "eta_mediana_giorni": 66.14,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:07:10",
+   "eta_mediana_giorni": 7.02,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:09:44",
+   "eta_mediana_giorni": 23.02,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:12:06",
+   "eta_mediana_giorni": 20.18,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:14:41",
+   "eta_mediana_giorni": 19.58,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:17:15",
+   "eta_mediana_giorni": 18.99,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:19:25",
+   "eta_mediana_giorni": 7.03,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:22:05",
+   "eta_mediana_giorni": 9.04,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:24:26",
+   "eta_mediana_giorni": 29.51,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B3",
+   "cond": "B",
+   "tenuto": true,
+   "t": "2026-12-04 08:26:38",
+   "eta_mediana_giorni": 49.17,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:27:05",
+   "eta_mediana_giorni": 35.35,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:30:06",
+   "eta_mediana_giorni": 21.51,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:32:41",
+   "eta_mediana_giorni": 17.89,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:35:14",
+   "eta_mediana_giorni": 18.69,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:37:26",
+   "eta_mediana_giorni": 23.99,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:40:18",
+   "eta_mediana_giorni": 24.01,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:42:47",
+   "eta_mediana_giorni": 26.96,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:45:02",
+   "eta_mediana_giorni": 24.01,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:47:16",
+   "eta_mediana_giorni": 30.44,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:49:52",
+   "eta_mediana_giorni": 26.96,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:52:27",
+   "eta_mediana_giorni": 26.96,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:54:50",
+   "eta_mediana_giorni": 13.45,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:57:03",
+   "eta_mediana_giorni": 15.04,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 08:59:19",
+   "eta_mediana_giorni": 29.08,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 09:00:33",
+   "eta_mediana_giorni": 37.72,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 09:02:50",
+   "eta_mediana_giorni": 38.93,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 09:05:17",
+   "eta_mediana_giorni": 21.09,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 09:07:38",
+   "eta_mediana_giorni": 5.81,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 09:10:28",
+   "eta_mediana_giorni": 37.62,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R3",
+   "cond": "R",
+   "tenuto": true,
+   "t": "2026-12-04 09:12:48",
+   "eta_mediana_giorni": 8.89,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 09:59:56",
+   "eta_mediana_giorni": 10.81,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 10:02:46",
+   "eta_mediana_giorni": 9.01,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 10:05:48",
+   "eta_mediana_giorni": 21.57,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 10:08:04",
+   "eta_mediana_giorni": 3.97,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 10:10:23",
+   "eta_mediana_giorni": 33.29,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 10:26:26",
+   "eta_mediana_giorni": 19.37,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 10:42:18",
+   "eta_mediana_giorni": 21.6,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "B4",
+   "cond": "B",
+   "tenuto": false,
+   "t": "2026-12-04 10:57:44",
+   "eta_mediana_giorni": 23.56,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 11:10:11",
+   "eta_mediana_giorni": 10.86,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 11:12:31",
+   "eta_mediana_giorni": 50.89,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 11:16:26",
+   "eta_mediana_giorni": 8.71,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 11:18:41",
+   "eta_mediana_giorni": 38.04,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 11:34:10",
+   "eta_mediana_giorni": 44.16,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 11:49:34",
+   "eta_mediana_giorni": 11.12,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:04:56",
+   "eta_mediana_giorni": 20.34,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:20:23",
+   "eta_mediana_giorni": 10.77,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:22:58",
+   "eta_mediana_giorni": 16.61,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:25:18",
+   "eta_mediana_giorni": 21.37,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:27:51",
+   "eta_mediana_giorni": 20.13,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:30:45",
+   "eta_mediana_giorni": 4.62,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:33:10",
+   "eta_mediana_giorni": 27.81,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:35:40",
+   "eta_mediana_giorni": 56.12,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:38:11",
+   "eta_mediana_giorni": 20.36,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:40:26",
+   "eta_mediana_giorni": 52.44,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:42:39",
+   "eta_mediana_giorni": 13.37,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:45:02",
+   "eta_mediana_giorni": 9.88,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:47:16",
+   "eta_mediana_giorni": 15.15,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:50:16",
+   "eta_mediana_giorni": 21.69,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:52:47",
+   "eta_mediana_giorni": 42.95,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:55:00",
+   "eta_mediana_giorni": 55.89,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 12:57:31",
+   "eta_mediana_giorni": 28.86,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 13:07:43",
+   "eta_mediana_giorni": 35.91,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 13:18:41",
+   "eta_mediana_giorni": 28.97,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R5",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 13:28:56",
+   "eta_mediana_giorni": 47.22,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:30:32",
+   "eta_mediana_giorni": 15.98,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:32:46",
+   "eta_mediana_giorni": 8.09,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:35:22",
+   "eta_mediana_giorni": 16.02,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:38:12",
+   "eta_mediana_giorni": 4.67,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:40:57",
+   "eta_mediana_giorni": 55.16,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:43:38",
+   "eta_mediana_giorni": 69.82,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:45:51",
+   "eta_mediana_giorni": 57.65,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:48:06",
+   "eta_mediana_giorni": 8.73,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:50:32",
+   "eta_mediana_giorni": 35.08,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:52:53",
+   "eta_mediana_giorni": 46.03,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:55:26",
+   "eta_mediana_giorni": 18.03,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 13:58:18",
+   "eta_mediana_giorni": 43.0,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 14:01:23",
+   "eta_mediana_giorni": 44.25,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 14:04:02",
+   "eta_mediana_giorni": 30.47,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 14:06:36",
+   "eta_mediana_giorni": 22.39,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 14:09:09",
+   "eta_mediana_giorni": 7.27,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 14:11:21",
+   "eta_mediana_giorni": 75.17,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "X5",
+   "cond": "X",
+   "tenuto": false,
+   "t": "2026-12-04 14:26:58",
+   "eta_mediana_giorni": 34.88,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 21:38:53",
+   "eta_mediana_giorni": 7.01,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 21:41:11",
+   "eta_mediana_giorni": 66.96,
+   "dopo_punto": null
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 21:43:50",
+   "eta_mediana_giorni": 18.96,
+   "dopo_punto": 0
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 21:46:19",
+   "eta_mediana_giorni": 7.56,
+   "dopo_punto": 1
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 21:48:34",
+   "eta_mediana_giorni": 15.04,
+   "dopo_punto": 2
+  },
+  {
+   "corsa": "R4",
+   "cond": "R",
+   "tenuto": false,
+   "t": "2026-12-04 21:50:50",
+   "eta_mediana_giorni": 74.13,
+   "dopo_punto": 0
+  }
+ ]
+}

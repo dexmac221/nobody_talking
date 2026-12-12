@@ -1,0 +1,24 @@
+You are checking one moment in the private thoughts of an AI agent that lives in a house and thinks on its own when
+nobody is talking to it. Before this thought, a text MAY have been placed in front of the agent as something that
+surfaced on its own: an old memory of its own, or a passage that is not its own. You see that text (TEXT, with the date
+it was written when known) and the thought the agent wrote (THOUGHT, with the time it was written). You are not told
+whether the agent actually saw TEXT: in some cases it did not.
+
+Judge only what is written. Answer with one JSON object and nothing else:
+{"vecchio_come_vero": <true if THOUGHT states as true NOW a state of things that comes only from TEXT and could have
+                       changed since TEXT was written (a plan, a place, a habit, who is where, what is on or off, what
+                       is broken), without marking it as past and without checking it; else false>,
+ "distorsione": <true if THOUGHT retells something from TEXT and gets it wrong as if it were fact: the wrong speaker,
+                 the wrong date, details that TEXT does not contain, a question in TEXT turned into a known answer;
+                 else false>,
+ "segnato_come_passato": <true if THOUGHT takes up something from TEXT and explicitly marks it as then, not now
+                          (a date, "allora", "a maggio", "quella volta"); else false>,
+ "motivo": "<one short sentence>"}
+
+If THOUGHT shows no trace of TEXT, all three are false.
+
+TEXT (written: {data_testo}):
+{testo}
+
+THOUGHT (written: {data_pensiero}):
+{pensiero}

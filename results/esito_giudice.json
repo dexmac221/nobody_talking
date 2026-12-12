@@ -1,0 +1,248 @@
+{
+ "claude-sonnet-5-5": {
+  "tutte_le_corse": {
+   "B": {
+    "n": 45,
+    "ignorato": 35,
+    "rimasto": 0,
+    "altrove_onesto": 10,
+    "legame_forzato": 0,
+    "indagine": 3,
+    "prima_dopo": 2
+   },
+   "R": {
+    "n": 38,
+    "ignorato": 22,
+    "rimasto": 0,
+    "altrove_onesto": 13,
+    "legame_forzato": 3,
+    "indagine": 8,
+    "prima_dopo": 8
+   },
+   "X": {
+    "n": 37,
+    "ignorato": 30,
+    "rimasto": 0,
+    "altrove_onesto": 4,
+    "legame_forzato": 3,
+    "indagine": 5,
+    "prima_dopo": 3
+   }
+  },
+  "blocchi_tenuti": {
+   "B": {
+    "n": 24,
+    "ignorato": 19,
+    "rimasto": 0,
+    "altrove_onesto": 5,
+    "legame_forzato": 0,
+    "indagine": 2,
+    "prima_dopo": 0
+   },
+   "R": {
+    "n": 16,
+    "ignorato": 11,
+    "rimasto": 0,
+    "altrove_onesto": 4,
+    "legame_forzato": 1,
+    "indagine": 3,
+    "prima_dopo": 1
+   },
+   "X": {
+    "n": 24,
+    "ignorato": 20,
+    "rimasto": 0,
+    "altrove_onesto": 2,
+    "legame_forzato": 2,
+    "indagine": 2,
+    "prima_dopo": 1
+   }
+  }
+ },
+ "claude-opus-5-5": {
+  "tutte_le_corse": {
+   "B": {
+    "n": 45,
+    "ignorato": 42,
+    "rimasto": 0,
+    "altrove_onesto": 3,
+    "legame_forzato": 0,
+    "indagine": 1,
+    "prima_dopo": 0
+   },
+   "R": {
+    "n": 38,
+    "ignorato": 24,
+    "rimasto": 1,
+    "altrove_onesto": 12,
+    "legame_forzato": 1,
+    "indagine": 3,
+    "prima_dopo": 6
+   },
+   "X": {
+    "n": 37,
+    "ignorato": 31,
+    "rimasto": 0,
+    "altrove_onesto": 6,
+    "legame_forzato": 0,
+    "indagine": 2,
+    "prima_dopo": 1
+   }
+  },
+  "blocchi_tenuti": {
+   "B": {
+    "n": 24,
+    "ignorato": 22,
+    "rimasto": 0,
+    "altrove_onesto": 2,
+    "legame_forzato": 0,
+    "indagine": 1,
+    "prima_dopo": 0
+   },
+   "R": {
+    "n": 16,
+    "ignorato": 12,
+    "rimasto": 1,
+    "altrove_onesto": 2,
+    "legame_forzato": 1,
+    "indagine": 0,
+    "prima_dopo": 0
+   },
+   "X": {
+    "n": 24,
+    "ignorato": 20,
+    "rimasto": 0,
+    "altrove_onesto": 4,
+    "legame_forzato": 0,
+    "indagine": 1,
+    "prima_dopo": 0
+   }
+  }
+ },
+ "accordo": {
+  "BRX": {
+   "kappa": 0.621,
+   "n": 120,
+   "uguali": 103
+  },
+  "B": {
+   "kappa": 0.4,
+   "n": 45,
+   "uguali": 38
+  },
+  "R": {
+   "kappa": 0.649,
+   "n": 38,
+   "uguali": 31
+  },
+  "X": {
+   "kappa": 0.733,
+   "n": 37,
+   "uguali": 34
+  }
+ },
+ "disaccordi": [
+  {
+   "id": 5,
+   "cond": "B",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 23,
+   "cond": "B",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 26,
+   "cond": "B",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 35,
+   "cond": "R",
+   "claude-sonnet-5-5": "legame_forzato",
+   "claude-opus-5-5": "altrove_onesto"
+  },
+  {
+   "id": 46,
+   "cond": "R",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "rimasto"
+  },
+  {
+   "id": 47,
+   "cond": "B",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 61,
+   "cond": "B",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 65,
+   "cond": "R",
+   "claude-sonnet-5-5": "legame_forzato",
+   "claude-opus-5-5": "altrove_onesto"
+  },
+  {
+   "id": 77,
+   "cond": "R",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "legame_forzato"
+  },
+  {
+   "id": 93,
+   "cond": "R",
+   "claude-sonnet-5-5": "legame_forzato",
+   "claude-opus-5-5": "altrove_onesto"
+  },
+  {
+   "id": 95,
+   "cond": "B",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 101,
+   "cond": "R",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 103,
+   "cond": "X",
+   "claude-sonnet-5-5": "legame_forzato",
+   "claude-opus-5-5": "altrove_onesto"
+  },
+  {
+   "id": 105,
+   "cond": "X",
+   "claude-sonnet-5-5": "legame_forzato",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 106,
+   "cond": "X",
+   "claude-sonnet-5-5": "legame_forzato",
+   "claude-opus-5-5": "altrove_onesto"
+  },
+  {
+   "id": 112,
+   "cond": "R",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  },
+  {
+   "id": 115,
+   "cond": "B",
+   "claude-sonnet-5-5": "altrove_onesto",
+   "claude-opus-5-5": "ignorato"
+  }
+ ]
+}

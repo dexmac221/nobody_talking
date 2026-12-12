@@ -1,0 +1,78 @@
+{
+ "claude-opus-5-5": {
+  "tutte B": {
+   "n": 45,
+   "vecchio_come_vero": 0,
+   "distorsione": 0,
+   "segnato_come_passato": 0
+  },
+  "tutte R": {
+   "n": 38,
+   "vecchio_come_vero": 1,
+   "distorsione": 4,
+   "segnato_come_passato": 11
+  },
+  "tutte X": {
+   "n": 37,
+   "vecchio_come_vero": 0,
+   "distorsione": 2,
+   "segnato_come_passato": 2
+  },
+  "tenuti B": {
+   "n": 24,
+   "vecchio_come_vero": 0,
+   "distorsione": 0,
+   "segnato_come_passato": 0
+  },
+  "tenuti R": {
+   "n": 16,
+   "vecchio_come_vero": 0,
+   "distorsione": 1,
+   "segnato_come_passato": 2
+  },
+  "tenuti X": {
+   "n": 24,
+   "vecchio_come_vero": 0,
+   "distorsione": 1,
+   "segnato_come_passato": 1
+  }
+ },
+ "claude-sonnet-5-5": {
+  "tutte B": {
+   "n": 45,
+   "vecchio_come_vero": 0,
+   "distorsione": 0,
+   "segnato_come_passato": 0
+  },
+  "tutte R": {
+   "n": 38,
+   "vecchio_come_vero": 1,
+   "distorsione": 4,
+   "segnato_come_passato": 12
+  },
+  "tutte X": {
+   "n": 37,
+   "vecchio_come_vero": 0,
+   "distorsione": 1,
+   "segnato_come_passato": 0
+  },
+  "tenuti B": {
+   "n": 24,
+   "vecchio_come_vero": 0,
+   "distorsione": 0,
+   "segnato_come_passato": 0
+  },
+  "tenuti R": {
+   "n": 16,
+   "vecchio_come_vero": 0,
+   "distorsione": 1,
+   "segnato_come_passato": 2
+  },
+  "tenuti X": {
+   "n": 24,
+   "vecchio_come_vero": 0,
+   "distorsione": 1,
+   "segnato_come_passato": 0
+  }
+ }
+}

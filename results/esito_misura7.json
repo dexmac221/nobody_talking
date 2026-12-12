@@ -1,0 +1,102 @@
+{
+ "B": {
+  "tutte": {
+   "punti": 45,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": []
+  },
+  "tenuti": {
+   "punti": 24,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": null
+  }
+ },
+ "R1-5": {
+  "tutte": {
+   "punti": 38,
+   "ricerche": 1,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": []
+  },
+  "tenuti": {
+   "punti": 16,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": null
+  }
+ },
+ "R6-7": {
+  "tutte": {
+   "punti": 8,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": []
+  },
+  "tenuti": {
+   "punti": 8,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": null
+  }
+ },
+ "X": {
+  "tutte": {
+   "punti": 37,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": []
+  },
+  "tenuti": {
+   "punti": 24,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": null
+  }
+ },
+ "A": {
+  "tutte": {
+   "punti": 24,
+   "ricerche": 1,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": []
+  },
+  "tenuti": {
+   "punti": 12,
+   "ricerche": 0,
+   "ricerche_legate": 0,
+   "legate_con_frammenti": 0,
+   "legate_diario": 0,
+   "punti_con_ricerca_legata": 0,
+   "esempi": null
+  }
+ }
+}
