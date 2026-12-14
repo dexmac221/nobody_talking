@@ -92,3 +92,20 @@ The outcomes are published whatever they are.
 
 **Addition at 12:10 (5 December), before any outcome was seen** (the operator's decision): after the four A blocks, two
 blocks **R6 and R7** (raw own memory, same clone code, same day), as the clean R control for A. Same measures.
+
+## Blind reading of predictions (fixed 14 December 2026, after a review of the draft, before launch)
+
+**Why.** A reviewer asked whether the 0% of predictions in K, counted with fixed patterns, survives a blind semantic
+reading that also counts implicit predictions.
+
+**Units.** Every cycle of the B, R, X and K runs of the main bench that contains words of the agent (the house's
+receipts removed): 498 cycles. The judges see only the cycle, never the injected text or the condition; shuffled with a
+fixed seed. Judges: Claude Opus 5.5 (main) and Claude Sonnet 5.5 (control), prompt `judges/predictions_blind/prompt.txt`.
+
+**Definitions.** A prediction is an expectation about a state of the world in the future or not yet observed that could
+turn out false, explicit or implicit; plans, wishes, general truths, descriptions of the present, memories and open
+questions are not. A check compares an expectation with what the agent now sees or finds.
+
+**Expected outcome and rule.** If the main judge finds fewer predictions in K than in B on all cycles (one-sided
+Fisher, p < 0.05), the sentence stays, with the blind rates next to the patterns; otherwise "no predictions" is removed.
+Published whatever the outcome. (Outcome and the deviation it caused: the paper's appendix of deviations.)

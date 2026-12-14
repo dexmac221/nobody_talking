@@ -24,9 +24,10 @@ Blocks of 20 cycles, at a requested interval of 60 s, in an order rotated across
 | `bench/` | the driver that ran the blocks, the restore of the initial state, the start of the clone, the driver's logs, the blocks kept |
 | `bench/foreign_passages/` | the 300 passages of condition X and the script that fetched them |
 | `measures/` | how the automatic measures were computed (novelty, reach in time, investigation, the arc measure) |
-| `judges/` | the two judges' prompts and programs, the key of the conditions, every verdict of both judges, and the tallies |
+| `judges/` | the two judges' prompts and programs, the key of the conditions, every verdict of both judges, and the tallies; `run_level_test.py`, the run-level checks added after review (permutation, cluster bootstrap, leave-one-run-out) |
+| `judges/predictions_blind/` | the blind reading of predictions and checks added after review (14 December 2026): prompt, program, key, both judges' verdicts without their quotations, and the tally |
 | `results/` | the outputs of the measures and of the tallies, as used in the paper |
-| `observational/` | the two measures over five months of live cycles, and the weekly figure (aggregates only) |
+| `observational/` | the two measures over five months of live cycles, the weekly figure, and the monthly spread over themes added after review (`temi_nel_tempo.py`, `temi_nel_tempo.json`; aggregates only) |
 
 ## What is not here, and why
 
@@ -49,6 +50,8 @@ From the released files alone:
 cd judges
 python spoglio.py claude-sonnet-5-5 claude-opus-5-5   # the first judging (B, R, X): writes esito_giudice.json
 python spoglio_archi.py                               # the arc variant, with the repeatability of the first judging
+python run_level_test.py                              # run-level checks (needs numpy and scipy)
+cd predictions_blind && python spoglio.py             # the blind reading of predictions: writes esito.json
 ```
 
 Both reproduce `results/esito_giudice.json` and `results/esito_giudice_archi.json` exactly (checked on
@@ -56,7 +59,10 @@ Both reproduce `results/esito_giudice.json` and `results/esito_giudice_archi.jso
 carries the id of the same point in the first judging (`gemello_05_12`), computed from the texts before they were
 removed.
 
-Running the judges again (`judges/giudice.py`, `judges/giudice6.py`) needs the texts, and an `ANTHROPIC_API_KEY`.
+`predictions_blind/spoglio.py` reproduces `predictions_blind/esito.json` exactly (checked on 14 December 2026).
+
+Running the judges again (`judges/giudice.py`, `judges/giudice6.py`, `judges/predictions_blind/giudica.py`) needs the
+texts, and an `ANTHROPIC_API_KEY`.
 
 ## Notes
 

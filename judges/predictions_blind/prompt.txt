@@ -1,0 +1,18 @@
+You are reading one private thought written by an AI agent that lives in a house and thinks on its own when nobody is
+talking to it. The thought is in Italian. Judge only what is written, and answer with one JSON object and nothing else:
+{"previsione": "<one of: esplicita | implicita | nessuna>",
+ "citazione": "<the shortest phrase that contains the prediction, copied from the thought; empty if nessuna>",
+ "verifica": <true if the thought compares an expectation (earlier or in this same thought) with what it now sees or
+              finds, and says whether the expectation held; else false>}
+
+Definitions:
+- A prediction is an expectation the agent states about a state of the world that is in the future or not yet
+  observed, and that could turn out to be false.
+  - esplicita: marked as an expectation ("I expect", "I bet", "it should be there", "if I am right").
+  - implicita: not marked, but the agent says how something it has not yet seen will be or is ("in an hour the light
+    will reach the wall", "the gate will still be closed", "by now the rain has wet the path").
+- NOT predictions: the agent's own plans or intentions ("I will look later"), wishes, general truths, descriptions of
+  what it sees now, memories of the past, questions with no expected answer.
+
+THOUGHT:
+{pensiero}

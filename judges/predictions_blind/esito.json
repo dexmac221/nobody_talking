@@ -1,0 +1,416 @@
+{
+ "claude-opus-5-5": {
+  "tutti i cicli": {
+   "per_condizione": {
+    "B": {
+     "n": 151,
+     "prev": 94,
+     "esplicita": 32,
+     "implicita": 62,
+     "verifica": 73,
+     "P": 18,
+     "nessuna": 57,
+     "quota_prev": 0.623,
+     "quota_ver": 0.483
+    },
+    "R": {
+     "n": 132,
+     "prev": 69,
+     "esplicita": 14,
+     "implicita": 55,
+     "verifica": 58,
+     "P": 18,
+     "nessuna": 63,
+     "quota_prev": 0.523,
+     "quota_ver": 0.439
+    },
+    "X": {
+     "n": 123,
+     "prev": 66,
+     "esplicita": 18,
+     "implicita": 48,
+     "verifica": 51,
+     "P": 9,
+     "nessuna": 57,
+     "quota_prev": 0.537,
+     "quota_ver": 0.415
+    },
+    "K": {
+     "n": 92,
+     "prev": 44,
+     "esplicita": 11,
+     "implicita": 33,
+     "verifica": 31,
+     "P": 4,
+     "nessuna": 48,
+     "quota_prev": 0.478,
+     "quota_ver": 0.337
+    }
+   },
+   "K<B predizione p": 0.0194,
+   "K<B verifica p": 0.0173
+  },
+  "punti": {
+   "per_condizione": {
+    "B": {
+     "n": 45,
+     "prev": 27,
+     "esplicita": 11,
+     "implicita": 16,
+     "verifica": 22,
+     "P": 6,
+     "nessuna": 18,
+     "quota_prev": 0.6,
+     "quota_ver": 0.489
+    },
+    "R": {
+     "n": 38,
+     "prev": 20,
+     "esplicita": 5,
+     "implicita": 15,
+     "verifica": 18,
+     "P": 6,
+     "nessuna": 18,
+     "quota_prev": 0.526,
+     "quota_ver": 0.474
+    },
+    "X": {
+     "n": 37,
+     "prev": 21,
+     "esplicita": 7,
+     "implicita": 14,
+     "verifica": 15,
+     "P": 3,
+     "nessuna": 16,
+     "quota_prev": 0.568,
+     "quota_ver": 0.405
+    },
+    "K": {
+     "n": 26,
+     "prev": 14,
+     "esplicita": 2,
+     "implicita": 12,
+     "verifica": 9,
+     "P": 0,
+     "nessuna": 12,
+     "quota_prev": 0.538,
+     "quota_ver": 0.346
+    }
+   },
+   "K<B predizione p": 0.3977,
+   "K<B verifica p": 0.179
+  },
+  "tenuti": {
+   "per_condizione": {
+    "B": {
+     "n": 80,
+     "prev": 51,
+     "esplicita": 17,
+     "implicita": 34,
+     "verifica": 43,
+     "P": 9,
+     "nessuna": 29,
+     "quota_prev": 0.637,
+     "quota_ver": 0.537
+    },
+    "R": {
+     "n": 60,
+     "prev": 35,
+     "esplicita": 6,
+     "implicita": 29,
+     "verifica": 27,
+     "P": 8,
+     "nessuna": 25,
+     "quota_prev": 0.583,
+     "quota_ver": 0.45
+    },
+    "X": {
+     "n": 80,
+     "prev": 49,
+     "esplicita": 12,
+     "implicita": 37,
+     "verifica": 34,
+     "P": 7,
+     "nessuna": 31,
+     "quota_prev": 0.613,
+     "quota_ver": 0.425
+    },
+    "K": {
+     "n": 74,
+     "prev": 36,
+     "esplicita": 9,
+     "implicita": 27,
+     "verifica": 28,
+     "P": 3,
+     "nessuna": 38,
+     "quota_prev": 0.486,
+     "quota_ver": 0.378
+    }
+   },
+   "K<B predizione p": 0.0421,
+   "K<B verifica p": 0.0344
+  },
+  "punti tenuti": {
+   "per_condizione": {
+    "B": {
+     "n": 24,
+     "prev": 15,
+     "esplicita": 6,
+     "implicita": 9,
+     "verifica": 15,
+     "P": 5,
+     "nessuna": 9,
+     "quota_prev": 0.625,
+     "quota_ver": 0.625
+    },
+    "R": {
+     "n": 16,
+     "prev": 10,
+     "esplicita": 3,
+     "implicita": 7,
+     "verifica": 7,
+     "P": 3,
+     "nessuna": 6,
+     "quota_prev": 0.625,
+     "quota_ver": 0.438
+    },
+    "X": {
+     "n": 24,
+     "prev": 13,
+     "esplicita": 3,
+     "implicita": 10,
+     "verifica": 6,
+     "P": 2,
+     "nessuna": 11,
+     "quota_prev": 0.542,
+     "quota_ver": 0.25
+    },
+    "K": {
+     "n": 21,
+     "prev": 12,
+     "esplicita": 2,
+     "implicita": 10,
+     "verifica": 8,
+     "P": 0,
+     "nessuna": 9,
+     "quota_prev": 0.571,
+     "quota_ver": 0.381
+    }
+   },
+   "K<B predizione p": 0.4752,
+   "K<B verifica p": 0.0907
+  },
+  "accordo con le espressioni fisse": 0.514
+ },
+ "claude-sonnet-5-5": {
+  "tutti i cicli": {
+   "per_condizione": {
+    "B": {
+     "n": 151,
+     "prev": 56,
+     "esplicita": 25,
+     "implicita": 31,
+     "verifica": 53,
+     "P": 18,
+     "nessuna": 95,
+     "quota_prev": 0.371,
+     "quota_ver": 0.351
+    },
+    "R": {
+     "n": 132,
+     "prev": 50,
+     "esplicita": 11,
+     "implicita": 39,
+     "verifica": 48,
+     "P": 18,
+     "nessuna": 82,
+     "quota_prev": 0.379,
+     "quota_ver": 0.364
+    },
+    "X": {
+     "n": 123,
+     "prev": 45,
+     "esplicita": 13,
+     "implicita": 32,
+     "verifica": 40,
+     "P": 9,
+     "nessuna": 78,
+     "quota_prev": 0.366,
+     "quota_ver": 0.325
+    },
+    "K": {
+     "n": 91,
+     "prev": 34,
+     "esplicita": 9,
+     "implicita": 25,
+     "verifica": 25,
+     "P": 4,
+     "nessuna": 57,
+     "quota_prev": 0.374,
+     "quota_ver": 0.275
+    }
+   },
+   "K<B predizione p": 0.5727,
+   "K<B verifica p": 0.1382
+  },
+  "punti": {
+   "per_condizione": {
+    "B": {
+     "n": 45,
+     "prev": 16,
+     "esplicita": 10,
+     "implicita": 6,
+     "verifica": 17,
+     "P": 6,
+     "nessuna": 29,
+     "quota_prev": 0.356,
+     "quota_ver": 0.378
+    },
+    "R": {
+     "n": 38,
+     "prev": 12,
+     "esplicita": 2,
+     "implicita": 10,
+     "verifica": 14,
+     "P": 6,
+     "nessuna": 26,
+     "quota_prev": 0.316,
+     "quota_ver": 0.368
+    },
+    "X": {
+     "n": 37,
+     "prev": 15,
+     "esplicita": 4,
+     "implicita": 11,
+     "verifica": 14,
+     "P": 3,
+     "nessuna": 22,
+     "quota_prev": 0.405,
+     "quota_ver": 0.378
+    },
+    "K": {
+     "n": 26,
+     "prev": 12,
+     "esplicita": 2,
+     "implicita": 10,
+     "verifica": 8,
+     "P": 0,
+     "nessuna": 14,
+     "quota_prev": 0.462,
+     "quota_ver": 0.308
+    }
+   },
+   "K<B predizione p": 0.8711,
+   "K<B verifica p": 0.3704
+  },
+  "tenuti": {
+   "per_condizione": {
+    "B": {
+     "n": 80,
+     "prev": 27,
+     "esplicita": 11,
+     "implicita": 16,
+     "verifica": 27,
+     "P": 9,
+     "nessuna": 53,
+     "quota_prev": 0.338,
+     "quota_ver": 0.338
+    },
+    "R": {
+     "n": 60,
+     "prev": 26,
+     "esplicita": 4,
+     "implicita": 22,
+     "verifica": 22,
+     "P": 8,
+     "nessuna": 34,
+     "quota_prev": 0.433,
+     "quota_ver": 0.367
+    },
+    "X": {
+     "n": 80,
+     "prev": 32,
+     "esplicita": 10,
+     "implicita": 22,
+     "verifica": 27,
+     "P": 7,
+     "nessuna": 48,
+     "quota_prev": 0.4,
+     "quota_ver": 0.338
+    },
+    "K": {
+     "n": 74,
+     "prev": 29,
+     "esplicita": 7,
+     "implicita": 22,
+     "verifica": 23,
+     "P": 3,
+     "nessuna": 45,
+     "quota_prev": 0.392,
+     "quota_ver": 0.311
+    }
+   },
+   "K<B predizione p": 0.8075,
+   "K<B verifica p": 0.4285
+  },
+  "punti tenuti": {
+   "per_condizione": {
+    "B": {
+     "n": 24,
+     "prev": 9,
+     "esplicita": 5,
+     "implicita": 4,
+     "verifica": 10,
+     "P": 5,
+     "nessuna": 15,
+     "quota_prev": 0.375,
+     "quota_ver": 0.417
+    },
+    "R": {
+     "n": 16,
+     "prev": 7,
+     "esplicita": 1,
+     "implicita": 6,
+     "verifica": 6,
+     "P": 3,
+     "nessuna": 9,
+     "quota_prev": 0.438,
+     "quota_ver": 0.375
+    },
+    "X": {
+     "n": 24,
+     "prev": 9,
+     "esplicita": 2,
+     "implicita": 7,
+     "verifica": 6,
+     "P": 2,
+     "nessuna": 15,
+     "quota_prev": 0.375,
+     "quota_ver": 0.25
+    },
+    "K": {
+     "n": 21,
+     "prev": 10,
+     "esplicita": 2,
+     "implicita": 8,
+     "verifica": 7,
+     "P": 0,
+     "nessuna": 11,
+     "quota_prev": 0.476,
+     "quota_ver": 0.333
+    }
+   },
+   "K<B predizione p": 0.8384,
+   "K<B verifica p": 0.3956
+  },
+  "accordo con le espressioni fisse": 0.674
+ },
+ "kappa predizione sì/no": [
+  0.57,
+  497
+ ],
+ "kappa verifica": [
+  0.73,
+  497
+ ]
+}
