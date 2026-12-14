@@ -52,6 +52,7 @@ python spoglio.py claude-sonnet-5-5 claude-opus-5-5   # the first judging (B, R,
 python spoglio_archi.py                               # the arc variant, with the repeatability of the first judging
 python run_level_test.py                              # run-level checks (needs numpy and scipy)
 cd predictions_blind && python spoglio.py             # the blind reading of predictions: writes esito.json
+python run_level.py                                   # the same with each run as one unit
 ```
 
 Both reproduce `results/esito_giudice.json` and `results/esito_giudice_archi.json` exactly (checked on
