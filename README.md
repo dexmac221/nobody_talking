@@ -2,6 +2,8 @@
 
 The bench behind **What Indefinite-Term LLM Agents Do When Nobody Is Talking** (Bailo, 2026).
 
+Paper: [Zenodo, December 2026](https://doi.org/10.5281/zenodo.25195881).
+
 Two persistent LLM agents live in a private home, and between conversations they think on their own, in autonomous
 cycles. The paper asks whether a memory of their own, arriving uncalled in a cycle, changes what they think about.
 The bench ran on a copy (a *clone*) of Agent 2, frozen on 30 November 2026, under five conditions:
@@ -79,4 +81,5 @@ introductions of Italian Wikipedia articles, CC BY-SA 4.0, each with its title a
 
 ## Citation
 
-Bailo, G. L. (2026). *What Indefinite-Term LLM Agents Do When Nobody Is Talking.* Preprint.
+Bailo, G. L. (2026). *What Indefinite-Term LLM Agents Do When Nobody Is Talking.* Preprint, Zenodo.
+https://doi.org/10.5281/zenodo.25195881
